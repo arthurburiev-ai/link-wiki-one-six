@@ -31,9 +31,9 @@ body {
   position: fixed;
   z-index: -2;
   inset: 0;
-  background-image: url("assets/model.png?v=6f0b1e91");
+  background-image: url("assets/model.png?v=facbdad5");
   background-size: cover;
-  background-position: center 32%;
+  background-position: center 52%;
   transform: scale(1.02);
 }
 
@@ -244,9 +244,6 @@ h1 {
   .backdrop {
     height: 100svh;
     background-repeat: no-repeat;
-    background-size: max(100%, 63.5svh) auto;
-    background-position: 65% bottom;
-    transform: none;
   }
 
   .backdrop::after {
@@ -273,11 +270,6 @@ h1 {
 }
 
 @media (orientation: portrait) and (max-height: 740px) {
-  .backdrop {
-    background-size: max(100%, 58svh) auto;
-    background-position: 65% calc(100% - 10svh);
-  }
-
   .backdrop::after {
     background:
       linear-gradient(180deg, rgba(13, 5, 19, 0.04) 12%, rgba(17, 7, 27, 0.35) 58%, #100914 90%),
@@ -289,8 +281,11 @@ h1 {
   .footer { margin-top: 0.5rem; }
 }
 
-@media (orientation: portrait) and (min-aspect-ratio: 2 / 3) {
-  .backdrop { background-position: center 60%; }
+@media (max-aspect-ratio: 9 / 16) {
+  .backdrop {
+    background-size: auto 128%;
+    background-position: center 78%;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
